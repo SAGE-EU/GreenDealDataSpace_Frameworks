@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-SOV-07",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "A participant's view of the catalogue may be filtered by its verified attributes, so it sees only what it is eligible to access. Target for MVP2, not in MVP1."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/data-sovereignty-and-technical-governance/1.-data-access-and-usage-policy-governance#id-1.6-access-policy-filtering-at-discovery"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

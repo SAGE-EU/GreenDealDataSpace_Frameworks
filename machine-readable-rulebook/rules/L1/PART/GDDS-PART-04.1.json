@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-PART-04.1",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "A role determines what a participant must satisfy at each stage of the lifecycle. The trust conditions established at identification and admission persist throughout participation and are tested again at monitoring."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/trust-and-participation-governance#how-roles-and-trust-conditions-apply-across-the-lifecycle"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

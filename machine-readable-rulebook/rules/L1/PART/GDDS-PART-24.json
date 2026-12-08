@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-PART-24",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "After admission, the DSGA notifies the decision and asks the participant to sign the Participation Agreement, adhere to the Rulebook and accept the service level agreements for its roles. Signing deadlines and full document set: TBD."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/trust-and-participation-governance/stage-2-eligibility-assessment-and-admission#id-2.4-final-admission-procedures"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-PART-22",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "When reviewing operational or executive governance decisions, the Supervisory Board may request further information, supporting evidence, corrective actions, or additional assessments before confirming, modifying, or reversing the decision under review. It may also review complaints, appeals, and cases of suspected non-compliance submitted by participants or identified through governance monitoring."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/trust-and-participation-governance/stage-2-eligibility-assessment-and-admission#id-2.2-admission-and-governance-oversight"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

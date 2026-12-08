@@ -1,0 +1,30 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-SOV-14",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "All participants accept the Acceptable Use Policy at onboarding. Certified roles also meet Sirtfi, the WISE Baseline AUP and AARC-G084, including log retention."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/data-sovereignty-and-technical-governance/6.-participant-responsibilities#rule",
+    "https://frameworks.greendealdata.eu/12-data-sovereignty-and-trust/trust-framework#baseline-security-and-data-protection-obligations"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

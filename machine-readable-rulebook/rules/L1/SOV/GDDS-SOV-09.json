@@ -1,0 +1,30 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-SOV-09",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Participants must declare the data models, vocabularies, code lists and classifications they use, with versions and authoritative references, and where applicable their identifier schemes, link types and event models. Local models are allowed if documented, versioned and referenced in the metadata."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/data-sovereignty-and-technical-governance/2.-semantic-transparency-and-interoperability#rule",
+    "https://frameworks.greendealdata.eu/11-data-interoperability/data-models"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

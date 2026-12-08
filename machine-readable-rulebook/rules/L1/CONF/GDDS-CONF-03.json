@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-CONF-03",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Conformity is assessed against recognised standards (ISO/IEC 27001, ISAE 3402 or SOC 2, eIDAS 2.0 assurance levels, sector standards). Certified roles also meet Sirtfi, the WISE Baseline AUP and AARC-G084. Assurance per role follows the iSHARE assessment framework."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/conformity-framework-and-governance-enforcement/1.-certification-and-conformity#id-1.3.-recognised-standards-and-references"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

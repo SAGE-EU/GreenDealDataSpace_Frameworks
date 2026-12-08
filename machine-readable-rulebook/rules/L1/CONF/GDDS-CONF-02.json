@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-CONF-02",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Assessment depth follows the tier: self-declaration, documentary review or independent certification. Who performs it is TBD (default: existing valid certifications are recognised)."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/conformity-framework-and-governance-enforcement/1.-certification-and-conformity#id-1.2.-conformity-assessment-methods"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

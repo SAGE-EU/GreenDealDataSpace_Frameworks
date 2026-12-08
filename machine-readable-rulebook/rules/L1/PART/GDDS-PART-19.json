@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-PART-19",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Eligibility per role. Required for all roles: EU/EEA establishment or an EU representative, legal capacity to enter binding agreements, verifiable legal identity, self-declaration on sanctionspast sanctions, investigations, prior exclusions, GDPR compliance statement. PKI/X.509 eSeal for machine-to-machine participants (not for Data Rights Holders). Conformance testing and an accredited certificate for Intermediaries and Service Providers (not applicable for Data Rigths Holder and Opitoinal for Data Provider and Data Recipient). Sector certification optional for Data Provider, Data Recipient and Data Rights Holder and recommended for Intermediary, Service Provider."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/trust-and-participation-governance/stage-2-eligibility-assessment-and-admission#id-2.1.1-eligibility-criteria-per-role"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

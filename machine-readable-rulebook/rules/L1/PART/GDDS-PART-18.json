@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-PART-18",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Application requirements come in two tiers: primary at submission, secondary when triggered by a role or onboarding step, with applicants told upfront. Guidance listing all documents is provided, and infrastructure-readiness questions come early in the form."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/trust-and-participation-governance/stage-2-eligibility-assessment-and-admission#id-2.1-eligibility-criteria-initial-proposal"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

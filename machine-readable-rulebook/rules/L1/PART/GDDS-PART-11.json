@@ -1,0 +1,30 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-PART-11",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Data Providers define which credentials are required for their datasets and from which trusted issuers, and make sure these work before data is onboarded. The GDDS maintains a credential ontology and a list of trusted issuers."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/trust-and-participation-governance/stage-1-participant-identification#procedure",
+    "https://frameworks.greendealdata.eu/12-data-sovereignty-and-trust/identity-and-attestation-management#id-4.-credential-enrichment-and-attribute-based-access"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

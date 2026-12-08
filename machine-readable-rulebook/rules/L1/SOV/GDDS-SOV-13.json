@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-SOV-13",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Participants' internal data governance must cover rights and permissions, data quality, monitoring of transactions, traceability, semantic declaration and regulatory compliance."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/data-sovereignty-and-technical-governance/6.-participant-responsibilities#rule"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

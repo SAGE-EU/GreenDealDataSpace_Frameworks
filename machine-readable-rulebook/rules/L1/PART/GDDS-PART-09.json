@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-PART-09",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Accepted identifiers: authoritative ones (business register, VAT, LEI, EORI) as primary for institutions; the iSHARE DID as the canonical participant identifier; ADS 1.1 IDs and EGI Check-In for research and academic communities. Non-authoritative identifiers such as email are only for contact, never for onboarding."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/trust-and-participation-governance/stage-1-participant-identification#rule"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

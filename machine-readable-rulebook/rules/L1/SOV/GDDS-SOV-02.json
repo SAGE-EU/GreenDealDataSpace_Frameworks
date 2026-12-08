@@ -1,0 +1,30 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-SOV-02",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Access is never implicit. The Data Provider or Rights Holder sets access and usage conditions per data product, as machine-readable policies checked at exchange; only participants whose verified identity and attributes meet them get access. Finding data in the catalogue never gives automatic access."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/data-sovereignty-and-technical-governance/1.-data-access-and-usage-policy-governance#id-1.1-access-is-never-implicit",
+    "https://frameworks.greendealdata.eu/operational-framework/intermediaries-and-operators/catalogue-and-data-brokerage-services"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

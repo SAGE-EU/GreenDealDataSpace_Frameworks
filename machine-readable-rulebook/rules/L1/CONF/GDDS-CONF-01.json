@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-CONF-01",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Two conformity tiers. Adhering participants (Data Provider, Data User, Data Rights Holder, Service Provider) self-declare conformity. Certified participants (the Intermediary functions: Participant Registry, Identity Provider, Authorisation Registry) are independently assessed before they may operate."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/conformity-framework-and-governance-enforcement/1.-certification-and-conformity#id-1.1.-tiered-conformity-model"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

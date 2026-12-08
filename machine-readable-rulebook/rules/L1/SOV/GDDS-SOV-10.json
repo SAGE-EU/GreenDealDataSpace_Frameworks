@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-SOV-10",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Participants keep provenance records for the data they contribute and traceability records for their exchanges. These records follow the same access rules as the data and are not public by default. The DSGA maintains the models and may request reports for audits or disputes."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/data-sovereignty-and-technical-governance/3.-data-provenance-and-traceability#rule"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

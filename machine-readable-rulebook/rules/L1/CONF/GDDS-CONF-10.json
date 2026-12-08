@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-CONF-10",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "IT-security emergencies are handled through a separate operational emergency-response process, not the governance notification-and-deadline sequence. Procedure: TBD."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/conformity-framework-and-governance-enforcement/2.-compliance-monitoring-and-governance-enforcement#id-2.4-related-incidents"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

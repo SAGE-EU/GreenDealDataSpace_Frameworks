@@ -1,0 +1,30 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-SOV-12",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Providers are expected to expose data through standard, governed interfaces such as connectors, not ad hoc channels. Any connector may be used if it follows the contract and protocols required by SAGE (Decentralised Claims Protocol, Verifiable Credentials, delegation evidence). Required standards: TBD."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/data-sovereignty-and-technical-governance/5.-governance-and-interoperability-of-components#rule",
+    "https://frameworks.greendealdata.eu/business-framework/data-space-offering"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

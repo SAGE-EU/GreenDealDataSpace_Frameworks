@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-PART-10",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Minimum assurance per identity pathway: Organisational eIDAS Substantial; Academic set by the institution (switch to the Individual pathway if insufficient); Individual: anonymous access only to open resources, Substantial or High for full access. Minimum per role: TBD."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/trust-and-participation-governance/stage-1-participant-identification#procedure"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

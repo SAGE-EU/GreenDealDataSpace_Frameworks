@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-PART-23",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Rigth to appeal a rejection. Mechanicm is as follows: A rejection must be in writing with reasons and basis. The applicant may contest within 5 working days, and the reviewing body must respond within 5 working days. The appeal is heard by a different body (Supervisory Board or Compliance & Ethics Committee proposed). Re-application waiting period: TBD."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/trust-and-participation-governance/stage-2-eligibility-assessment-and-admission#right-of-appeal"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

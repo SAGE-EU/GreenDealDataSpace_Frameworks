@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-SOV-04",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Custom and conditional policies (time limits, purpose limitation, use-case scope, geographic limits) are allowed within limits set by governance, and may not be used to get around baseline obligations. Approval path: TBD."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/data-sovereignty-and-technical-governance/1.-data-access-and-usage-policy-governance#id-1.3-custom-and-conditional-policies"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

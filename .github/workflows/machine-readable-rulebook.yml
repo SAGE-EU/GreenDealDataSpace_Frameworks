@@ -1,0 +1,25 @@
+name: Machine-readable rulebook
+
+# Runs when the rules change, and when the GitBook text they link to changes.
+on:
+  push:
+    paths:
+      - "machine-readable-rulebook/**"
+      - "**.md"
+      - ".github/workflows/machine-readable-rulebook.yml"
+  pull_request:
+    paths:
+      - "machine-readable-rulebook/**"
+      - "**.md"
+      - ".github/workflows/machine-readable-rulebook.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r machine-readable-rulebook/requirements.txt
+      - run: python machine-readable-rulebook/scripts/gdds_rulebook.py validate

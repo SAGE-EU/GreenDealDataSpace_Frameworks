@@ -1,0 +1,31 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-PART-06",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Intermediaries and Service Providers must pass conformity assessment before admission and keep a valid certification."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/trust-and-participation-governance#how-roles-and-trust-conditions-apply-across-the-lifecycle"
+  ],
+  "decisionStatus": "candidate",
+  "notes": [
+    "Note: this conflicts with GDDS-CONF-01, which puts Service Providers in the Adhering tier."
+  ]
+}

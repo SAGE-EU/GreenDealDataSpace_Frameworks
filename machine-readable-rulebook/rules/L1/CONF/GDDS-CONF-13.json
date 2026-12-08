@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-CONF-13",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Suspension deactivates credentials temporarily (registry status: suspended). Revocation is permanent: the agreement ends, the registry status becomes obsolete, credentials are deactivated and a network-wide notice is issued."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/conformity-framework-and-governance-enforcement/3.-suspension-revocation-and-voluntary-withdrawal#id-3.1-involuntary-measures"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

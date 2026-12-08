@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-CONF-11.1",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "The measures applied along this ladder are:\nWarning — a cautionary notice stating the non-compliance, the rectification required, and the deadline.\nSuspension — temporary deactivation of the participant’s credentials (the Participant Registry status is set to suspended) until the issue is rectified.\nExclusion / revocation — permanent deactivation of credentials, termination of the participation agreement, and a network-wide notice for information purposes."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/conformity-framework-and-governance-enforcement/2.-compliance-monitoring-and-governance-enforcement#id-2.5-enforcement-ladder"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

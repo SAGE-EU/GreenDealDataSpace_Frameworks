@@ -1,0 +1,45 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-CONF-12",
+  "version": "0.1",
+  "title": "Right to be heard",
+  "statement": {
+    "en": "Before an enforcement measure takes effect, the compliance authority must let the participant contest the notification or warning and must reply within the set period."
+  },
+  "strength": "MUST",
+  "deonticType": "obligation",
+  "accountable": ["gdds:role/dsga", "gdds:role/compliance-ethics-committee"],
+  "executor": ["gdds:role/dsga", "gdds:role/compliance-ethics-committee"],
+  "level": 1,
+  "pattern": "process",
+  "parameters": [
+    {"name": "contestPeriod", "datatype": "duration", "case": "default", "value": "5 working days", "setAt": 1, "stricter": "higher"},
+    {"name": "replyPeriod", "datatype": "duration", "case": "default", "value": "5 working days", "setAt": 1, "stricter": "lower"},
+    {"name": "responsePeriod", "datatype": "duration", "case": "default", "value": "5 working days", "setAt": 1, "stricter": "higher"}
+  ],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "E1",
+  "assuranceLevel": "",
+  "control": "On event (after a notification or warning), by the compliance authority (DSGA with the Compliance & Ethics Committee, proposed): the participant's contest is received and answered within the deadlines before the measure takes effect.",
+  "evidence": [],
+  "trustFramework": "none",
+  "expressions": [
+    {
+      "type": "none",
+      "enforcementClass": "E1",
+      "note": "Checked by people. Mechanism adapted from the iSHARE Trust Framework."
+    }
+  ],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/conformity-framework-and-governance-enforcement/2.-compliance-monitoring-and-governance-enforcement#id-2.6-right-to-be-heard"
+  ],
+  "decisionStatus": "example",
+  "notes": [
+    "Worked example from the working sheet: shows a rule with no L0 parent and three parameters. The rule itself lives in rules/L1/CONF/GDDS-CONF-12.json.",
+    "Parent: no L0 rule fits; closest is dssc:M0.principle.02 (fair and transparent participation).",
+    "Split suggested: (a) the participant MAY contest within 5 working days; (b) the compliance authority MUST reply within 5 working days; (c) the participant MAY respond within 5 further working days.",
+    "Compliance authority (DSGA with the Compliance & Ethics Committee) is proposed, to be confirmed by WP4.",
+    "assuranceLevel, evidence and building blocks: TBD (D4.1 names none)."
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/gdds/rulebook/schema/gdds-rule-record.schema.json",
+  "title": "GDDS rule record",
+  "description": "One rule of the GDDS machine-readable rulebook (Level 1). Based on the Prometheus-X rule bank schema (schema/upstream/rule-record.schema.json, commit b26f00d), which follows the DSSC rule record. GDDS changes are listed under $comment.",
+  "$comment": "GDDS changes to the upstream schema: (1) @id uses gdds:rule/GDDS-<AREA>-<NN>; (2) roles add GDDS bodies and roles (gdds:role/...); (3) parent may be null at level 1, for GDDS rules with no fitting L0 rule; (4) buildingBlock is limited to the Blueprint 4.0 names in $defs/buildingBlock; (5) expression type adds delegation-evidence (iSHARE); (6) optional notes field for open points, split suggestions and conflicts; (7) evidence.visibleTo uses the same role identifiers as accountable and executor; (8) source must be a link to the published GDDS Frameworks (GitBook).",
+  "type": "object",
+  "required": [
+    "@context", "@id", "version", "title", "statement", "strength", "deonticType",
+    "accountable", "executor", "level", "pattern", "parent", "buildingBlock",
+    "enforcementClass", "assuranceLevel", "control", "evidence", "trustFramework",
+    "expressions", "source", "decisionStatus"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "@context": {"type": "string"},
+    "@id": {"type": "string", "pattern": "^gdds:rule/GDDS-(PART|CONF|SOV|GOV|LEG|TECH|BUS)-[0-9]{2}(\\.[0-9]+)?$"},
+    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+$"},
+    "title": {"type": "string", "minLength": 1},
+    "statement": {
+      "type": "object",
+      "required": ["en"],
+      "propertyNames": {"pattern": "^[a-z]{2}$"},
+      "additionalProperties": {"type": "string", "minLength": 1}
+    },
+    "strength": {"enum": ["MUST", "SHOULD", "MAY"]},
+    "deonticType": {"enum": ["obligation", "prohibition", "permission"]},
+    "accountable": {"$ref": "#/$defs/roles"},
+    "executor": {"$ref": "#/$defs/roles"},
+    "level": {"type": "integer", "minimum": 0, "maximum": 3},
+    "pattern": {
+      "enum": [
+        "purpose-limitation", "release-threshold", "local-processing", "anonymisation",
+        "credential", "retention", "publication", "logging", "contract", "process", "governance"
+      ]
+    },
+    "parameters": {"type": "array", "items": {"$ref": "#/$defs/parameter"}},
+    "parent": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "required": ["rule", "baselineVersion"],
+          "additionalProperties": false,
+          "properties": {
+            "rule": {"type": "string", "pattern": "^(dssc:|ptx:rule/)[A-Za-z0-9.-]+$"},
+            "baselineVersion": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+$"}
+          }
+        }
+      ]
+    },
+    "buildingBlock": {"type": "array", "minItems": 1, "maxItems": 2, "uniqueItems": true, "items": {"$ref": "#/$defs/buildingBlock"}},
+    "enforcementClass": {"$ref": "#/$defs/enforcementClass"},
+    "assuranceLevel": {"enum": ["L1", "L2", "L3"]},
+    "control": {"type": "string", "minLength": 1},
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["type", "visibleTo"],
+        "additionalProperties": false,
+        "properties": {
+          "type": {"type": "string", "minLength": 1},
+          "visibleTo": {"$ref": "#/$defs/roles"}
+        }
+      }
+    },
+    "trustFramework": {"type": "string", "minLength": 1},
+    "expressions": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/expression"}},
+    "source": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string", "pattern": "^https://frameworks\\.greendealdata\\.eu/"}
+    },
+    "decisionStatus": {"enum": ["agreed", "provisional", "candidate", "example"]},
+    "notes": {"type": "array", "items": {"type": "string", "minLength": 1}}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"level": {"const": 0}}},
+      "then": {"properties": {"parent": {"type": "null"}}}
+    }
+  ],
+  "$defs": {
+    "roles": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "role:governance-authority", "role:data-provider", "role:data-user", "role:service-provider",
+          "role:operator", "role:intermediary", "role:participant",
+          "gdds:role/data-rights-holder",
+          "gdds:role/dsga", "gdds:role/council-of-participants", "gdds:role/supervisory-board",
+          "gdds:role/compliance-ethics-committee", "gdds:role/dsg-orchestrator",
+          "gdds:role/participant-registry", "gdds:role/authorisation-registry", "gdds:role/identity-provider"
+        ]
+      }
+    },
+    "buildingBlock": {
+      "enum": [
+        "Data product description", "Data model description", "Data access", "Data exchange",
+        "Data sharing contract", "Trust framework", "Provenance and observability",
+        "Business model", "Data space offerings", "Intermediaries and operators",
+        "Organisational form and governance authority", "Participation management", "Contractual framework"
+      ]
+    },
+    "enforcementClass": {"enum": ["E0", "E1", "E2", "E3"]},
+    "parameter": {
+      "type": "object",
+      "required": ["name", "datatype", "case", "setAt"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string", "pattern": "^[a-z][A-Za-z0-9]*$"},
+        "datatype": {"enum": ["boolean", "integer", "decimal", "string", "iri", "duration", "list"]},
+        "case": {"enum": ["open", "bounded", "default", "fixed"]},
+        "value": {},
+        "allowedValues": {"type": "array", "minItems": 1},
+        "setAt": {"type": "integer", "minimum": 0, "maximum": 3},
+        "stricter": {"enum": ["higher", "lower", "subset", "false", "true"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"case": {"enum": ["default", "fixed"]}}}, "then": {"required": ["value"]}},
+        {"if": {"properties": {"case": {"const": "bounded"}}}, "then": {"required": ["allowedValues"]}}
+      ]
+    },
+    "expression": {
+      "type": "object",
+      "required": ["type"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "odrl-template", "credential-requirement", "shacl-shape", "contract-clause",
+            "release-gate", "monitoring", "delegation-evidence", "none", "not-yet-specified"
+          ]
+        },
+        "ref": {"type": "string"},
+        "artifact": {"type": "string"},
+        "check": {"type": "string"},
+        "enforcementClass": {"$ref": "#/$defs/enforcementClass"},
+        "coverage": {"enum": ["full", "partial"]},
+        "note": {"type": "string"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"type": {"enum": ["none", "not-yet-specified"]}}},
+          "then": {"not": {"anyOf": [{"required": ["ref"]}, {"required": ["artifact"]}]}},
+          "else": {"required": ["ref", "artifact"]}
+        }
+      ]
+    }
+  }
+}

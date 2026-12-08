@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-SOV-05",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Data owners may selectively share and delegate access and usage rights. A delegation is bounded, does not transfer ownership and can be revoked; it is expressed as delegation evidence checked by the Authorisation Registry."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/data-sovereignty-and-technical-governance/1.-data-access-and-usage-policy-governance#id-1.4-selective-sharing-and-delegation-of-rights"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

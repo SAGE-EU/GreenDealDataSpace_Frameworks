@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-CONF-11",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Enforcement follows a graduated, proportionate sequence:\n1. Non-compliance is reported and classified by the responsible compliance authority.\n2. The participant is notified of the non-compliance and, where rectification is possible, is given a defined deadline to remedy it.\n3. Persistent or unremedied non-compliance is upscaled to the next severity level; a final warning may be issued.\n4. Continued breach, or critical non-compliance, leads to suspension and, ultimately, to revocation or exclusion (see section 3 Suspension, Revocation & Voluntary Withdrawal)."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/conformity-framework-and-governance-enforcement/2.-compliance-monitoring-and-governance-enforcement#id-2.5-enforcement-ladder"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

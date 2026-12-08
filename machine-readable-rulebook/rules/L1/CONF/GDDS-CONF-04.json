@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-CONF-04",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Certification is issued upon successful conformity assessment, is valid for a defined period, then must be renewed. Early re-assessment can be triggered by material changes, incidents or monitoring findings. Validity period: TBD."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/conformity-framework-and-governance-enforcement/1.-certification-and-conformity#id-1.4.-certification-lifecycle"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

@@ -1,0 +1,29 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-SOV-03",
+  "version": "0.1",
+  "title": "",
+  "statement": {
+    "en": "Licences and usage rights must be clearly defined and enforceable. The DSGA owns a reference library of licence templates (iSHARE licence model) and approves additions; providers choose licences for their own data. Library contents: TBD."
+  },
+  "strength": "",
+  "deonticType": "",
+  "accountable": [],
+  "executor": [],
+  "level": 1,
+  "pattern": "",
+  "parameters": [],
+  "parent": null,
+  "buildingBlock": [],
+  "enforcementClass": "",
+  "assuranceLevel": "",
+  "control": "",
+  "evidence": [],
+  "trustFramework": "",
+  "expressions": [],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/data-sovereignty-and-technical-governance/1.-data-access-and-usage-policy-governance#id-1.2-licensing-models-and-the-gdds-reference-library"
+  ],
+  "decisionStatus": "candidate",
+  "notes": []
+}

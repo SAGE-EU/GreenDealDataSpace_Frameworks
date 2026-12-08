@@ -1,0 +1,71 @@
+{
+  "@context": "https://raw.githubusercontent.com/SAGE-EU/GreenDealDataSpace_Frameworks/v1.2_machine-readable/machine-readable-rulebook/context/gdds-rulebook.jsonld",
+  "@id": "gdds:rule/GDDS-PART-08",
+  "version": "0.1",
+  "title": "Participant identification",
+  "statement": {
+    "en": "Every participant must be identified before admission, using a verifiable identifier appropriate to its participant type, and must meet the minimum level of identity assurance required for its intended role."
+  },
+  "strength": "MUST",
+  "deonticType": "obligation",
+  "accountable": ["gdds:role/dsga"],
+  "executor": ["role:operator", "role:participant"],
+  "level": 1,
+  "pattern": "credential",
+  "parameters": [
+    {
+      "name": "identifierTypes",
+      "datatype": "list",
+      "case": "bounded",
+      "allowedValues": [
+        "authoritative identifier: business register number",
+        "authoritative identifier: VAT number",
+        "authoritative identifier: LEI",
+        "authoritative identifier: EORI",
+        "iSHARE DID (canonical participant identifier)",
+        "ADS 1.1 digital ID (research and academic communities)",
+        "EGI Check-In (research and academic communities)"
+      ],
+      "setAt": 1,
+      "stricter": "subset"
+    },
+    {
+      "name": "minIdentityAssurance",
+      "datatype": "string",
+      "case": "default",
+      "value": "Organisational pathway: eIDAS Substantial; Academic pathway: set by the institution (Individual pathway if insufficient); Individual pathway: Substantial or High for full access, anonymous access to open resources only; per role: TBD (WP4 / WP3)",
+      "setAt": 1,
+      "stricter": "higher"
+    }
+  ],
+  "parent": {"rule": "dssc:M1.participation.02", "baselineVersion": "0.1"},
+  "buildingBlock": ["Organisational form and governance authority", "Participation management"],
+  "enforcementClass": "E1",
+  "assuranceLevel": "L1",
+  "control": "At onboarding, by the GDDS Operator under DSGA oversight: identity verified; authoritative identifiers validated against official registries at registration. The resulting iSHARE DID is the canonical participant identifier.",
+  "evidence": [
+    {"type": "participant-registry-entry", "visibleTo": ["gdds:role/dsga", "role:participant"]}
+  ],
+  "trustFramework": "iSHARE Trust Framework as applied in the GDDS; version: TBD (WP3); accepted issuers: GDDS list of trusted credential issuers (how an issuer becomes trusted: TBD, WP3)",
+  "expressions": [
+    {
+      "type": "none",
+      "enforcementClass": "E1",
+      "note": "The Operator checks authoritative identifiers (business register, VAT, LEI, EORI) against official registries at registration."
+    },
+    {
+      "type": "not-yet-specified",
+      "enforcementClass": "E2",
+      "note": "Automated validation of the eIDAS eSeal (X.509) behind the iSHARE DID; eIDAS 2.0 wallet identities when available."
+    }
+  ],
+  "source": [
+    "https://frameworks.greendealdata.eu/governance-framework/gdds-rulebook/trust-and-participation-governance/stage-1-participant-identification#rule"
+  ],
+  "decisionStatus": "example",
+  "notes": [
+    "Worked example from the working sheet: shows how a filled-in record looks. The rule itself lives in rules/L1/PART/GDDS-PART-08.json.",
+    "Evidence taken from the L0 parent; D4.1 names no evidence.",
+    "Email and other non-authoritative identifiers are for contact only and are not listed as allowed identifier types."
+  ]
+}
